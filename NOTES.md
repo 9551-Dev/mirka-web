@@ -5,10 +5,10 @@
 - Deleted `sosky/`, `docs/sosky/`, `zlatamirka.md`, `zlatamirka.png`, and `docs/zlatamirka.webp`.
 - Copied `mk-shadows-logo.gif` and `mk-shadows-trailer.mp4` to `docs/`.
 - Removed unused `.statue-glow` CSS from `index.html` and `docs/index.html`.
+- Replaced the 3 older October news cards with the 3 new news cards in descending date order (`6. 12. 2026`, `5. 12. 2026`, `29. 11. 2026`) in `index.html` and `docs/index.html`.
 
 ## Broken / Missing
 - None known.
 
 ## Next
-- Decide whether to keep or remove the `"Nejchytřejší člověk roku 2026"` mention in Petráčková Zuzana's bio (`index.html` / `docs/index.html`).
-- Commit and push changes when ready.
+- Commit and push the updated news cards to GitHub when ready.
